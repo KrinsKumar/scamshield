@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">ScamShield</string>
+    <string name="share_label">Check with ScamShield</string>
+    <string name="channel_name">Risky messages</string>
+</resources>
