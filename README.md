@@ -43,7 +43,7 @@ Core logic has JVM unit tests: `./gradlew :core:test`.
 This is a sideloaded test build: Google Play restricts SMS permissions to default SMS apps.
 
 ## Disclosure
-Written with an AI coding assistant (Claude Code). No other pre-existing code is included. Sample messages are fictional.
+Written with an AI coding assistant (Claude Code). The logo was drawn as SVG with OpenAI Codex CLI. No other pre-existing code is included. Sample messages are fictional.
 
 ## License
 Apache-2.0
