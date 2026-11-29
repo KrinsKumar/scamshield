@@ -44,7 +44,7 @@ class SmsReceiver : BroadcastReceiver() {
             PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT,
         )
         val n = NotificationCompat.Builder(context, ScamShieldApp.CHANNEL_ID)
-            .setSmallIcon(android.R.drawable.ic_dialog_alert)
+            .setSmallIcon(R.drawable.ic_notification)
             .setContentTitle("This message looks risky")
             .setContentText("From ${sms.sender}. Tap to check it privately on your phone.")
             .setContentIntent(open)
