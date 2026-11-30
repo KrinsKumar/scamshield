@@ -191,7 +191,8 @@ class MainActivity : ComponentActivity() {
             NanoState.NeedsDownload -> "Download Gemini Nano to check texts privately. It's a one-time download." to "Download"
             is NanoState.Unavailable -> "${s.why}. ScamShield will use its built-in rules, and the cloud for suspicious texts." to null
         }
-        if (nano == NanoState.Ready) return
+        // No banner when this phone has no Gemini Nano: the built-in rules take over quietly.
+        if (nano == NanoState.Ready || nano is NanoState.Unavailable) return
         Card(
             Modifier.fillMaxWidth(), shape = RoundedCornerShape(20.dp),
             colors = CardDefaults.cardColors(containerColor = P.card), border = BorderStroke(1.dp, P.line),
